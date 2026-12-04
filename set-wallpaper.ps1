@@ -1,4 +1,4 @@
-$TargetUser   = "Jadwiga"
+$TargetUser   = "Student"
 $NewWallpaper = "C:\TAPETY\winter-1680.jpg"
 $HivePath     = "C:\Users\$TargetUser\NTUSER.DAT"
 
