@@ -1,4 +1,4 @@
-$TargetUser = "Jadwiga"
+$TargetUser = "Student"
 $HivePath   = "C:\Users\$TargetUser\NTUSER.DAT"
 
 reg load HKU\TempUser $HivePath
